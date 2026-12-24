@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Saad Ali ki Dholki</title>
-<meta name="description" content="Saad ke ghar walay aap ko dawat de rahe hain. Hafta, 26 December, raat 10 baje.">
+<meta name="description" content="Saad ke ghar walay aap ko dawat de rahe hain. Hafta, 26 December, raat 10 baje, Saad ke ghar par.">
 <meta name="theme-color" content="#7d0a45">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Saad Ali ki Dholki Night">
-<meta property="og:description" content="Saad ke ghar walay aap ko dawat de rahe hain. Hafta, 26 December, raat 10 baje.">
-<meta property="og:url" content="https://saadkc.github.io/dholki2027/">
-<meta property="og:image" content="https://saadkc.github.io/dholki2027/preview.png">
+<meta property="og:description" content="Saad ke ghar walay aap ko dawat de rahe hain. Hafta, 26 December, raat 10 baje, Saad ke ghar par.">
+<meta property="og:url" content="https://saadkc.github.io/dholki/">
+<meta property="og:image" content="https://saadkc.github.io/dholki/preview.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Noto+Nastaliq+Urdu:wght@700&family=Rakkas&display=swap">
 <style>
 :root{color-scheme:dark;--rani:#b80f56;--plum:#4a0830;--gold:#ffb21a;--orange:#ff7a1a;--teal:#056b6e;--pale:#fff0d6}
-*{box-sizing:border-box;min-width:0}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:var(--rani);color:#fff;font:500 17px/1.55 "Baloo 2",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Rakkas,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
 h2{font-size:clamp(36px,6vw,60px)}h3{font-size:28px}p{margin:0}
@@ -40,6 +40,7 @@ button[aria-pressed=true],.go{background:var(--gold);border-color:var(--gold);co
 .ur{font:700 clamp(26px,4vw,38px)/2 "Noto Nastaliq Urdu",serif;color:var(--gold)}
 #top header p:last-child{font-size:clamp(19px,2.6vw,24px);margin:12px auto 0;text-wrap:balance}
 #drum{position:relative;width:min(560px,92vw);margin:10px 0;touch-action:manipulation}
+#drum,#drum *,.sb,.sb *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;outline:none}
 #drum .hit{cursor:pointer}
 #drum svg{overflow:visible;transition:transform .09s}
 #drum.l svg{transform:rotate(-3deg) scale(1.02)}#drum.r svg{transform:rotate(3deg) scale(1.02)}
@@ -63,7 +64,7 @@ button[aria-pressed=true],.go{background:var(--gold);border-color:var(--gold);co
   <header>
     <p class="ur" lang="ur" dir="rtl">ڈھولکی کی رات</p>
     <h1><span>Saad Ali ki</span> Dholki Night</h1>
-    <p>Saad ke ghar walay aap ko dawat de rahe hain. Hafta, 26 December, raat 10&nbsp;baje.</p>
+    <p>Saad ke ghar walay aap ko dawat de rahe hain. Hafta, 26 December, raat 10&nbsp;baje, Saad ke ghar&nbsp;par.</p>
   </header>
   <div id="drum">
     <svg viewBox="0 0 640 350" role="img" aria-label="Phoolon wali rangeen dholki">
@@ -89,7 +90,7 @@ button[aria-pressed=true],.go{background:var(--gold);border-color:var(--gold);co
       <rect class="hit" data-h="l" x="30" y="40" width="290" height="280" fill="transparent"/><rect class="hit" data-h="r" x="320" y="40" width="290" height="280" fill="transparent"/>
     </svg>
   </div>
-  <div class="row"><button class="go play" type="button">Dholki bajao</button><span>ya dholki ke dono taraf tap karein</span></div>
+  <div class="row"><button class="go play" type="button">Dholki bajao</button><span id="hint" aria-live="polite">ya dholki ke dono taraf tap karein</span></div>
 </section>
 
 <style>
@@ -109,12 +110,14 @@ button[aria-pressed=true],.go{background:var(--gold);border-color:var(--gold);co
 
 <style>
 #vibe{background:var(--orange);color:#3a0626;overflow:hidden;padding-bottom:0}
-#vibe .in{display:grid;grid-template-columns:minmax(90px,190px) minmax(0,1fr) minmax(90px,190px);gap:20px clamp(16px,5vw,64px);align-items:end;text-align:center}
+#vibe .in{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr) minmax(120px,190px);gap:20px clamp(16px,5vw,64px);align-items:end;text-align:center}
 #vibe .t{padding-bottom:clamp(40px,6vw,80px);align-self:center}#vibe p{font-size:21px;max-width:26em;margin:16px auto 0}
+.sb{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:12px;width:100%;box-sizing:border-box;-webkit-tap-highlight-color:transparent}.sb:focus-visible{outline:3px solid #3a0626;outline-offset:4px}.sb span{background:#3a0626;color:#fff;border-radius:99px;padding:8px 16px;font:700 16px/1.25 "Baloo 2",system-ui,sans-serif;text-align:center}.sb.on span{background:var(--rani)}.sb:active .spk{transform:scale(.97)}
+#tv{margin:20px auto 0;width:100%;max-width:460px;aspect-ratio:16/9;min-height:200px;border-radius:14px;overflow:hidden;background:#2c041c;border:6px solid #3a0626}#tv[hidden],#off[hidden]{display:none}#tv iframe{width:100%;height:100%;border:0;display:block}#vibe #np{font-size:18px;font-weight:700;margin-top:10px}#off{margin-top:10px}
 .spk{width:100%}.cone{transition:transform .1s}#vibe.on .cone{transform:scale(1.1)}
 @media(max-width:700px){#vibe .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);justify-items:center}#vibe .t{grid-column:1/-1;grid-row:1;padding-bottom:12px}.spk{max-width:150px}}
 </style>
-<section id="vibe"><div class="in"><svg class="spk" viewBox="0 0 180 300" aria-hidden="true"><path d="M10 6h148a10 10 0 0 1 10 10v268a10 10 0 0 1-10 10H10z" fill="#2c041c"/><rect x="4" y="6" width="150" height="288" rx="10" fill="#6b0a3f"/><rect x="14" y="16" width="130" height="268" rx="6" fill="#4a0830"/><g class="cone" style="transform-origin:79px 78px"><circle cx="79" cy="78" r="38" fill="#ffb21a"/><circle cx="79" cy="78" r="30" fill="#2c041c"/><circle cx="79" cy="78" r="12" fill="#e5236f"/></g><g class="cone" style="transform-origin:79px 200px"><circle cx="79" cy="200" r="60" fill="#ffb21a"/><circle cx="79" cy="200" r="50" fill="#2c041c"/><circle cx="79" cy="200" r="34" fill="#056b6e"/><circle cx="79" cy="200" r="17" fill="#ffd45e"/></g></svg><div class="t"><h2>Dhol hamara, speakers hamare, vibe aap ki</h2><p>Dhol bhi hai, speakers bhi hain. Aap ne bas aana hai aur mahol banana hai.</p></div><svg class="spk" viewBox="0 0 180 300" aria-hidden="true"><path d="M10 6h148a10 10 0 0 1 10 10v268a10 10 0 0 1-10 10H10z" fill="#2c041c"/><rect x="4" y="6" width="150" height="288" rx="10" fill="#6b0a3f"/><rect x="14" y="16" width="130" height="268" rx="6" fill="#4a0830"/><g class="cone" style="transform-origin:79px 78px"><circle cx="79" cy="78" r="38" fill="#ffb21a"/><circle cx="79" cy="78" r="30" fill="#2c041c"/><circle cx="79" cy="78" r="12" fill="#e5236f"/></g><g class="cone" style="transform-origin:79px 200px"><circle cx="79" cy="200" r="60" fill="#ffb21a"/><circle cx="79" cy="200" r="50" fill="#2c041c"/><circle cx="79" cy="200" r="34" fill="#056b6e"/><circle cx="79" cy="200" r="17" fill="#ffd45e"/></g></svg></div></section>
+<section id="vibe"><div class="in"><button class="sb" type="button" data-s="0"><span></span><svg class="spk" viewBox="0 0 180 300" aria-hidden="true"><path d="M10 6h148a10 10 0 0 1 10 10v268a10 10 0 0 1-10 10H10z" fill="#2c041c"/><rect x="4" y="6" width="150" height="288" rx="10" fill="#6b0a3f"/><rect x="14" y="16" width="130" height="268" rx="6" fill="#4a0830"/><g class="cone" style="transform-origin:79px 78px"><circle cx="79" cy="78" r="38" fill="#ffb21a"/><circle cx="79" cy="78" r="30" fill="#2c041c"/><circle cx="79" cy="78" r="12" fill="#e5236f"/></g><g class="cone" style="transform-origin:79px 200px"><circle cx="79" cy="200" r="60" fill="#ffb21a"/><circle cx="79" cy="200" r="50" fill="#2c041c"/><circle cx="79" cy="200" r="34" fill="#056b6e"/><circle cx="79" cy="200" r="17" fill="#ffd45e"/></g></svg></button><div class="t"><h2>Dhol hamara, speakers hamare, vibe aap ki</h2><p>Dhol bhi hai, speakers bhi hain. Aap ne bas aana hai aur mahol banana hai. Speaker pe tap karein, gaana shuru!</p><div id="tv" hidden></div><p id="np" aria-live="polite"></p><button id="off" type="button" hidden>Gaana band karo</button></div><button class="sb" type="button" data-s="1"><span></span><svg class="spk" viewBox="0 0 180 300" aria-hidden="true"><path d="M10 6h148a10 10 0 0 1 10 10v268a10 10 0 0 1-10 10H10z" fill="#2c041c"/><rect x="4" y="6" width="150" height="288" rx="10" fill="#6b0a3f"/><rect x="14" y="16" width="130" height="268" rx="6" fill="#4a0830"/><g class="cone" style="transform-origin:79px 78px"><circle cx="79" cy="78" r="38" fill="#ffb21a"/><circle cx="79" cy="78" r="30" fill="#2c041c"/><circle cx="79" cy="78" r="12" fill="#e5236f"/></g><g class="cone" style="transform-origin:79px 200px"><circle cx="79" cy="200" r="60" fill="#ffb21a"/><circle cx="79" cy="200" r="50" fill="#2c041c"/><circle cx="79" cy="200" r="34" fill="#056b6e"/><circle cx="79" cy="200" r="17" fill="#ffd45e"/></g></svg></button></div></section>
 
 <style>
 #line{background:var(--rani);padding:34px 0 0;overflow:hidden}
@@ -155,7 +158,7 @@ button[aria-pressed=true],.go{background:var(--gold);border-color:var(--gold);co
 #night{background:var(--teal);overflow:hidden}
 #night .in{max-width:860px}
 #night ol{list-style:none;margin:44px 0 0;padding:0;position:relative}
-#night ol .g{position:absolute;left:0;top:0;width:40px;height:100%}
+#night ol .g{position:absolute;left:0;top:0;width:40px;height:100%;height:calc(round(down,100% - 30px,26px) + 30px)}
 #night li{padding:0 0 44px 68px}#night li:nth-child(odd){padding-left:clamp(68px,14vw,150px)}
 #night li:last-child{padding-bottom:0}
 #night h3{color:#ffd45e;font-size:clamp(28px,4.6vw,42px)}#night li p{font-size:19px;max-width:32em;margin-top:6px}
@@ -163,11 +166,12 @@ button[aria-pressed=true],.go{background:var(--gold);border-color:var(--gold);co
 <section id="night"><div class="in">
   <h2>Raat kaisi hogi</h2>
   <ol>
-    <svg class="g" aria-hidden="true"><g stroke-linecap="round" stroke-dasharray="0 26"><line x1="20" y1="14" x2="20" y2="100%" stroke="#ff7a1a" stroke-width="30"/><line x1="20" y1="14" x2="20" y2="100%" stroke="#ffb21a" stroke-width="18"/><line x1="20" y1="14" x2="20" y2="100%" stroke="#ffe08a" stroke-width="7"/></g></svg>
-    <li><h3>Jootay utaro, qareeb baitho</h3><p>Farsh pe gol daira, beech mein dholki, aur ek chamach us ke liye jo taal pakka rakhe.</p></li>
-    <li><h3>Tappay ka muqabla</h3><p>Ek taraf gaayegi, doosri taraf jawab degi. Bol bhool jana maaf hai, chup baithna maaf nahi.</p></li>
-    <li><h3>Phir sab khare ho jayenge</h3><p>Koi luddi shuru karega, koi aap ka haath khench lega, aur kursi pe koi nahi bachega.</p></li>
-    <li><h3>Aakhri gaana, paanch dafa</h3><p>Jab tak haath laal na ho jayein aur gala baith na jaye, dholki band nahi hogi.</p></li>
+    <svg class="g" aria-hidden="true"><g stroke-linecap="round" stroke-dasharray="0 26"><line x1="20" y1="15" x2="20" y2="100%" stroke="#ff7a1a" stroke-width="30"/><line x1="20" y1="15" x2="20" y2="100%" stroke="#ffb21a" stroke-width="18"/><line x1="20" y1="15" x2="20" y2="100%" stroke="#ffe08a" stroke-width="7"/></g></svg>
+    <li><h3>Mast naha dho kar aana</h3><p>Tayyar ho kar, khana wagera kha kar aana hai.</p></li>
+    <li><h3>Special refreshments ka intezam hai</h3></li>
+    <li><h3>Full shor sharaba karna hai</h3><p>Full nachna gaana karna hai, aur mahol mein full rang daalne hain.</p></li>
+    <li><h3>Packs lagane hain</h3></li>
+    <li><h3>Ghar nahi jana!</h3><p>Jab tak thak na jayein, gala kharab na ho jaye, aur haath dhol baja baja kar laal na ho jayein.</p></li>
   </ol>
 </div></section>
 
@@ -178,7 +182,7 @@ button[aria-pressed=true],.go{background:var(--gold);border-color:var(--gold);co
 #dup i{flex:1;transform-origin:top;border-radius:0 0 50% 50%/0 0 36px 36px;box-shadow:inset -14px 0 0 #0002,inset 10px 0 0 #fff2;border-bottom:10px solid #ffe08a}
 #dup i:nth-child(even){height:86%}
 </style>
-<section id="wear"><div class="in"><h2>Aisa rang pehno jo ghoome</h2>
+<section id="wear"><div class="in"><h2>Aisa rang pehno jo night ko special banaye</h2>
 <p>Peela, gulabi, orange, tota green. Khankti hui choorian. Aur jootay aise jo aasani se utar jayein.</p></div>
 <div id="dup" aria-hidden="true"></div></section>
 
@@ -195,7 +199,7 @@ footer{background:var(--plum);text-align:center;padding:36px 18px 44px}footer h3
   <p id="msg" aria-live="polite"></p>
   <button class="go" id="copy" type="button">Jawab copy karein</button>
 </div></section>
-<footer><h3>Milte hain dance floor pe</h3><p>Dawat Saad Ali ke ghar walon ki taraf se</p><p>Saad Ali ki Dholki Night, hafta 26 December, raat 10 baje</p></footer>
+<footer><h3>Milte hain dance floor pe</h3><p>Dawat Saad Ali ke ghar walon ki taraf se</p><p>Saad Ali ki Dholki Night, hafta 26 December, raat 10 baje, Saad ke ghar par</p></footer>
 
 <script>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -267,22 +271,51 @@ pick(0);
 
 /* Drum sound, made in the browser */
 const audio=()=>{try{ac??=new (window.AudioContext||webkitAudioContext)();ac.resume()}catch(e){}};
-const tone=(f1,f2,len,vol,type='sine')=>{if(!ac)return;const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.setValueAtTime(f1,t);o.frequency.exponentialRampToValueAtTime(f2,t+len*.6);g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.001,t+len);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+len)};
-const drum=$('#drum');
+const tone=(f1,f2,len,vol,type='sine')=>{if(ac?.state!=='running')return;const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.setValueAtTime(f1,t);o.frequency.exponentialRampToValueAtTime(f2,t+len*.6);g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.001,t+len);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+len)};
+const drum=$('#drum'),skin=drum.querySelector('svg');let off1=0;
+/* A finger tap gives the drum a bigger bounce than the automatic beat */
+const bounce=s=>{if(calm)return;const d=s=='l'?-1:1;skin.animate([{transform:'none'},{transform:`rotate(${7*d}deg) scale(1.09,.94)`,offset:.2},{transform:`rotate(${-4*d}deg) scale(.97,1.05)`,offset:.5},{transform:`rotate(${2*d}deg) scale(1.02)`,offset:.75},{transform:'none'}],{duration:420,easing:'ease-out'})};
 const hit=(s,v=1)=>{if(s=='l'){tone(165,72,.42,.75*v);tone(330,110,.08,.25*v,'triangle')}else{tone(520,390,.16,.38*v,'triangle');tone(1250,820,.05,.16*v)}
- drum.classList.remove('l','r');void drum.offsetWidth;drum.classList.add(s);setTimeout(()=>drum.classList.remove(s),calm?60:300)};
-$$('.hit').forEach(h=>h.onpointerdown=()=>{audio();hit(h.dataset.h)});
+ drum.classList.remove('l','r');void drum.offsetWidth;drum.classList.add(s);clearTimeout(off1);off1=setTimeout(()=>drum.classList.remove('l','r'),calm?60:480)};
+$$('.hit').forEach(h=>h.onpointerdown=()=>{audio();hit(h.dataset.h);bounce(h.dataset.h)});
 const BEAT=['lr','l','r','r','r','l','l','r'],vibe=$('#vibe');
-let bar=0;
+let bar=0,song=false,tune=false;
+/* Our own wedding tune (semitones above D, one per drum stroke), used where YouTube can't play */
+const _=null,MEL=[0,_,4,5,7,_,7,5,9,_,7,5,4,_,_,_,5,_,5,4,2,_,4,5,4,2,0,_,-3,_,0,_,12,_,12,10,9,_,7,9,10,_,9,7,5,_,_,_,7,_,9,7,5,4,2,4,5,4,2,_,0,_,0,_];
+const lead=n=>{if(n===_||ac?.state!=='running')return;const t=ac.currentTime,g=ac.createGain(),l=ac.createBiquadFilter();l.type='lowpass';l.frequency.value=2300;g.gain.setValueAtTime(.001,t);g.gain.linearRampToValueAtTime(.16,t+.025);g.gain.exponentialRampToValueAtTime(.001,t+.36);l.connect(g).connect(ac.destination);
+ for(const d of[-6,6]){const o=ac.createOscillator();o.type='sawtooth';o.frequency.value=293.66*2**(n/12);o.detune.value=d;o.connect(l);o.start(t);o.stop(t+.38)}};
 /* One clock drives the dancers and the drum: two drum strokes to each frame */
-const tick=()=>{if(sound){const n=sub%8;[...BEAT[n]].forEach(s=>hit(s,n%4?.65:1));if(BEAT[n].includes('l')){vibe.classList.add('on');setTimeout(()=>vibe.classList.remove('on'),110)}}
+const tick=()=>{if(tune)lead(MEL[sub%64]);if(song&&sub%2==0){vibe.classList.add('on');setTimeout(()=>vibe.classList.remove('on'),130)}
+ if(sound){const n=sub%8;[...BEAT[n]].forEach(s=>hit(s,n%4?.65:1));if(BEAT[n].includes('l')){vibe.classList.add('on');setTimeout(()=>vibe.classList.remove('on'),110)}}
  if(run&&sub%2==0){fr=(fr+1)%4;if(fr==0&&all&&++bar%2==0){sel=(sel+1)%4;info()}if(seen($('#floor')))draw();if(seen(track))line.forEach((e,i)=>pose(e,LP[(i+fr)%4]))}
  sub++};
 const go=()=>{clearInterval(timer);timer=0;const ms=fast?200:330;document.documentElement.style.setProperty('--t',ms*1.5+'ms');if((run||sound)&&!document.hidden)timer=setInterval(tick,ms);
  $$('.play').forEach(b=>b.textContent=sound?'Dholki band karo':'Dholki bajao');$('#speed').textContent=fast?'Aahista karein':'Tez karein';$('#pause').textContent=run?'Rokein':'Chalayein'};
-$$('.play').forEach(b=>b.onclick=()=>{audio();sound=!sound;if(sound){sub=0;run=true}go()});
-$('#speed').onclick=()=>{fast=!fast;go()};$('#pause').onclick=()=>{run=!run;if(!run)sound=false;go()};
-addEventListener('visibilitychange',()=>{if(document.hidden)sound=false;go()});go();
+$$('.play').forEach(b=>b.onclick=()=>{audio();if(waiting){waiting=false;hint();return}const was=song;if(was)songOff();sound=was||!sound;if(sound){sub=0;run=true}go()});
+$('#speed').onclick=()=>{fast=!fast;go()};$('#pause').onclick=()=>{run=!run;if(!run){if(tune)songOff();sound=false}go()};
+addEventListener('visibilitychange',()=>{if(document.hidden){if(tune)songOff();sound=false}go()});go();
+
+/* Speakers: the official video plays from YouTube. To change a song, change its name and video id here. */
+const SONGS=[{n:'Shakar Wandaan',id:'Q3e8svkEnm0'},{n:'London Thumakda',id:'udra3Mfw2oo'}];
+const yt=self===top&&/^http/.test(location.protocol),tv=$('#tv'),np=$('#np'),off=$('#off'),sbs=$$('.sb');let was=false;
+sbs.forEach((b,i)=>{b.firstElementChild.textContent=yt?SONGS[i].n:'Dhun bajao';b.setAttribute('aria-label',yt?SONGS[i].n+' chalao':'Dhun bajao')});
+function songOff(){if(song)fast=was;song=tune=sound=false;tv.innerHTML='';tv.hidden=off.hidden=true;np.textContent='';sbs.forEach(b=>b.classList.remove('on'));go()}
+const ownTune=t=>{tv.innerHTML='';tv.hidden=true;tune=sound=song=true;sub=0;np.textContent=t;go()};
+sbs.forEach((b,i)=>b.onclick=()=>{const same=b.classList.contains('on');songOff();if(same)return;audio();was=fast;fast=run=true;song=true;b.classList.add('on');off.hidden=false;
+ if(!yt)return ownTune('Dhun baj rahi hai');
+ const f=document.createElement('iframe');f.title=SONGS[i].n;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.referrerPolicy='strict-origin-when-cross-origin';
+ f.src=`https://www.youtube.com/embed/${SONGS[i].id}?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+ f.onload=()=>f.contentWindow?.postMessage('{"event":"listening","id":1}','*');tv.hidden=false;tv.append(f);np.textContent=SONGS[i].n;tv.scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'});go()});
+off.onclick=songOff;
+addEventListener('message',e=>{const f=tv.firstChild;if(!f||e.source!==f.contentWindow||e.origin!=='https://www.youtube.com')return;let m;try{m=JSON.parse(e.data)}catch(x){return}
+ if(m.event=='onError')return ownTune('YouTube nahi chala, is liye hamari apni dhun baj rahi hai');
+ const st=m.info?.playerState;if(st===0)songOff();else if(st===1)song=true;else if(st===2)song=false});
+
+/* The dholki starts by itself. Browsers keep a new page silent until the first tap, so the sound joins in then. */
+let waiting=true;const hint=()=>$('#hint').textContent=waiting&&sound?'Awaaz ke liye kahin bhi tap karein':'ya dholki ke dono taraf tap karein';
+sound=true;audio();if(ac){ac.onstatechange=()=>{if(ac.state=='running')$('#hint').textContent='ya dholki ke dono taraf tap karein'};if(ac.state=='running')waiting=false}hint();go();
+for(const e of['pointerup','touchend','keydown'])addEventListener(e,()=>{if(waiting)audio()},{passive:true});
+addEventListener('click',()=>{if(waiting){waiting=false;hint()}});
 
 /* Countdown to 10 pm Pakistan time */
 const T=Date.parse('2026-12-26T22:00:00+05:00'),cd=$('#cd');
